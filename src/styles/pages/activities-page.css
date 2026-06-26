@@ -1,0 +1,347 @@
+.activity-list-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+.activity-list-toolbar {
+    margin-bottom: 18px;
+}
+
+.activity-filters-card {
+    padding: 0;
+    border-radius: 20px;
+}
+
+.activity-filters-toggle {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    min-height: 54px;
+    padding: 10px 20px;
+    border: none;
+    background: transparent;
+    color: var(--text);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.activity-filters-toggle .section-title-text {
+    font-size: 20px;
+}
+
+.activity-filters-toggle span:last-child {
+    font-size: 20px;
+    color: var(--text-soft);
+}
+
+.activity-filters-grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    padding: 0 22px;
+}
+
+.activity-filters-actions {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: flex-end;
+    padding: 16px 22px 20px;
+}
+
+.planner {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.planner-day {
+    display: grid;
+    grid-template-columns: 94px 1fr;
+    gap: 16px;
+    align-items: start;
+}
+
+.planner-date-card {
+    width: 94px;
+    height: 94px;
+    position: sticky;
+    top: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    border-radius: 24px;
+    border: 1px solid var(--purple-24);
+    background: linear-gradient(180deg, var(--surface-card-top), var(--surface-card-bottom));
+    box-shadow: var(--shadow-surface-card);
+}
+
+.planner-date-card span {
+    color: var(--card-text-soft);
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.planner-date-card span:first-child {
+    color: var(--primary);
+}
+
+.planner-date-card strong {
+    color: var(--card-text);
+    font-size: 34px;
+    line-height: 1;
+    font-weight: 900;
+    letter-spacing: -0.05em;
+}
+
+.planner-day-panel {
+    padding: 16px 22px;
+    border-radius: 24px;
+    border: 1px solid var(--purple-24);
+    background:
+        radial-gradient(circle at top left, var(--purple-08), transparent 28%),
+        linear-gradient(180deg, var(--surface-card-top), var(--surface-card-bottom));
+    box-shadow: var(--shadow-surface-card);
+}
+
+.planner-day-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 8px;
+}
+
+.planner-day-top .page-subtitle-text {
+    margin: 0;
+}
+
+.planner-items {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.planner-items::before {
+    content: '';
+    position: absolute;
+    top: 7px;
+    bottom: 7px;
+    left: 83px;
+    width: 2px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, var(--purple-32), var(--purple-08));
+}
+
+.planner-row {
+    position: relative;
+    display: grid;
+    grid-template-columns: 64px 28px 1fr;
+    gap: 12px;
+    padding: 12px 0;
+    border-top: 1px solid var(--purple-16);
+}
+
+.planner-row:first-child {
+    border-top: none;
+    padding-top: 0;
+}
+
+.planner-row:last-child {
+    padding-bottom: 0;
+}
+
+.planner-time {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.planner-time strong {
+    color: var(--card-text);
+    font-size: 18px;
+    font-weight: 850;
+}
+
+.planner-time span {
+    color: var(--card-text-faint);
+    font-size: 13px;
+}
+
+.planner-dot {
+    position: relative;
+    z-index: 2;
+    width: 16px;
+    height: 16px;
+    margin-top: 3px;
+    border-radius: 999px;
+    border: 3px solid var(--primary);
+    background: var(--bg);
+    box-shadow: 0 0 0 6px var(--purple-16);
+}
+
+.planner-info {
+    min-width: 0;
+}
+
+.planner-row-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+}
+
+.planner-row-header .card-title-text {
+    font-size: 17px;
+}
+
+.activities-location {
+    margin: 4px 0 0;
+}
+
+.activities-description {
+    margin: 6px 0 0;
+    line-height: 1.45;
+    font-size: 14px;
+}
+
+.activities-badges {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.activity-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 25px;
+    padding: 0 9px;
+    border-radius: 999px;
+    border: 1px solid var(--purple-24);
+    background: var(--purple-16);
+    color: var(--card-text-soft);
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.status-confirmed {
+    background: var(--success-12);
+    border-color: var(--success-18);
+    color: var(--message-success-text);
+}
+
+.status-cancelled {
+    background: var(--danger-12);
+    border-color: var(--danger-18);
+    color: var(--message-error-text);
+}
+
+.status-done {
+    background: var(--purple-16);
+    border-color: var(--purple-32);
+    color: var(--text);
+}
+
+.activities-meta {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 7px;
+    color: var(--card-text-faint);
+    font-size: 13px;
+}
+
+.activities-actions {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+    margin-top: 9px;
+}
+
+.activities-actions .btn {
+    padding: 0.62rem 0.9rem;
+    border-radius: 14px;
+}
+
+.activities-danger-btn {
+    color: #ffb3b3;
+}
+
+.activities-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.activities-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+}
+
+.activities-empty-card {
+    padding: 22px;
+}
+
+@media (max-width: 900px) {
+    .activity-filters-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .planner-day {
+        grid-template-columns: 1fr;
+    }
+
+    .planner-date-card {
+        position: static;
+    }
+}
+
+@media (max-width: 640px) {
+    .planner-day-panel {
+        padding: 18px;
+    }
+
+    .planner-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .planner-items::before,
+    .planner-dot {
+        display: none;
+    }
+
+    .planner-time {
+        flex-direction: row;
+    }
+
+    .planner-row-header {
+        flex-direction: column;
+    }
+
+    .activities-badges {
+        justify-content: flex-start;
+    }
+
+    .activities-form-grid {
+        grid-template-columns: 1fr;
+    }
+}

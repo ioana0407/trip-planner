@@ -1,0 +1,155 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --bg: #0f1220;
+  --bg-gradient-top: #111425;
+  --bg-gradient-bottom: #161a2e;
+
+  --bg-wave-1: rgba(139, 128, 255, 0.12);
+  --bg-wave-2: rgba(111, 99, 255, 0.09);
+  --bg-wave-3: rgba(167, 139, 250, 0.08);
+  --bg-wave-4: rgba(139, 128, 255, 0.04);
+
+
+  --bg-glow-top-left: rgba(150, 141, 252, 0.322);
+  --bg-glow-top-right: rgba(151, 120, 247, 0.347);
+  --bg-glow-bottom-left: rgba(124, 58, 237, 0.285);
+
+  --primary: #a29aff;
+  --primary-hover: #a79fff;
+  --primary-soft: rgba(139, 128, 255, 0.18);
+  --primary-gradient-end: rgba(125, 110, 255, 0.9);
+  --secondary-text: #f0edff;
+
+  --message-error-text: #ffd4d4;
+  --message-success-text: #c8ffe7;
+
+  --text: #faf8ff;
+  --text-soft: #c9ccff;
+
+  --text-faint: #7f82ab;
+
+  --card-text: #faf8ff;
+  --card-text-soft: #e8e9ff;
+  --card-text-faint: #8f93b3;
+
+  --placeholder: #dde0ff;
+  --option-text: #f5f3ff;
+  --option-bg: #3b386d;
+
+  --purple-08: rgba(139, 128, 255, 0.08);
+  --purple-16: rgba(139, 128, 255, 0.16);
+  --purple-24: rgba(139, 128, 255, 0.24);
+  --purple-32: rgba(139, 128, 255, 0.32);
+
+  --white-04: rgba(255, 255, 255, 0.04);
+  --white-08: rgba(255, 255, 255, 0.08);
+
+  --danger-12: rgba(239, 68, 68, 0.12);
+  --danger-18: rgba(239, 68, 68, 0.18);
+  --success-12: rgba(16, 185, 129, 0.12);
+  --success-18: rgba(16, 185, 129, 0.18);
+
+  --sidebar-top: var(--purple-16);
+  --sidebar-bottom: var(--purple-08);
+  --sidebar-border: var(--white-04);
+
+  --nav-active-top: rgba(140, 120, 255, 0.25);
+  --nav-active-bottom: rgba(140, 120, 255, 0.12);
+
+  --surface-dark-top: rgba(69, 49, 116, 0.94);
+  --surface-dark-bottom: rgba(28, 27, 67, 0.92);
+
+  --surface-card-top: rgba(54, 51, 103, 0.94);
+  --surface-card-bottom: rgba(24, 27, 61, 0.92);
+
+  --surface-soft-top: var(--purple-08);
+  --surface-soft-bottom: var(--white-04);
+
+  --input-top: var(--purple-24);
+  --input-bottom: var(--purple-32);
+
+  --input-focus-top: var(--purple-08);
+  --input-focus-bottom: var(--purple-08);
+
+  --overlay-dark: rgba(8, 10, 18, 0.58);
+
+
+  --border: var(--purple-16);
+  --border-strong: var(--purple-32);
+  --card-border: var(--purple-24);
+
+  --shadow-sm: 0 12px 28px rgba(0, 0, 0, 0.22);
+  --shadow: 0 20px 42px rgba(0, 0, 0, 0.30);
+  --shadow-lg: 0 28px 64px rgba(0, 0, 0, 0.36);
+
+  --shadow-surface-dark:
+    0 24px 64px rgba(0, 0, 0, 0.36),
+    inset 0 1px 0 var(--white-04);
+
+  --shadow-surface-card:
+    0 14px 30px rgba(0, 0, 0, 0.24),
+    inset 0 1px 0 var(--white-04);
+
+  --shadow-button-primary:
+    0 16px 32px rgba(139, 128, 255, 0.24),
+    0 0 22px rgba(139, 128, 255, 0.05),
+    inset 0 1px 0 var(--white-08);
+
+  --shadow-button-primary-hover:
+    0 20px 40px rgba(139, 128, 255, 0.32),
+    0 0 22px rgba(139, 128, 255, 0.15),
+    inset 0 1px 0 var(--white-08);
+
+  --glow-purple: 0 0 28px rgba(139, 128, 255, 0.18);
+
+  --focus-ring: 0 0 0 4px rgba(139, 128, 255, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(70% 65% at 0% 0%, var(--bg-glow-top-left), transparent 70%),
+    radial-gradient(38% 34% at 100% 0%, var(--bg-glow-top-right), transparent 62%),
+    radial-gradient(42% 36% at 0% 100%, var(--bg-glow-bottom-left), transparent 64%),
+    radial-gradient(46% 30% at 30% 22%, var(--bg-wave-1), transparent 72%),
+    radial-gradient(40% 26% at 68% 42%, var(--bg-wave-2), transparent 74%),
+    radial-gradient(34% 22% at 52% 78%, var(--bg-wave-3), transparent 76%),
+    linear-gradient(120deg, transparent 0%, var(--bg-wave-4) 35%, transparent 70%),
+    linear-gradient(180deg, var(--bg-gradient-top) 0%, var(--bg-gradient-bottom) 100%);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+input,
+textarea,
+select {
+  color-scheme: dark;
+}

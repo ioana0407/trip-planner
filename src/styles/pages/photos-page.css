@@ -1,0 +1,228 @@
+.photo-toolbar {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.photo-uploader-filter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--text-soft);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.photo-uploader-filter .input {
+    min-width: 210px;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 12px;
+}
+
+.photo-thumb {
+    position: relative;
+    height: 140px;
+    padding: 0;
+    border: 1px solid var(--card-border);
+    border-radius: 18px;
+    background: var(--purple-08);
+    cursor: pointer;
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform 0.18s ease,
+        border-color 0.18s ease,
+        box-shadow 0.18s ease;
+}
+
+.photo-thumb:hover {
+    transform: translateY(-2px);
+    border-color: var(--purple-32);
+    box-shadow: var(--shadow-surface-card);
+}
+
+.photo-thumb img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.photo-empty-card {
+    padding: 22px;
+}
+
+.photo-upload-count {
+    margin: -4px 0 4px;
+    color: var(--text-soft);
+    font-size: 14px;
+}
+
+.photos-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+}
+
+.photo-caption-actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.photo-lightbox-actions .btn,
+.photo-caption-actions .btn {
+    padding: 0.68rem 0.95rem;
+    border-radius: 14px;
+}
+
+.photo-lightbox-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1100;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: rgba(7, 8, 16, 0.78);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.photo-lightbox {
+    position: relative;
+    width: min(100%, 980px);
+    max-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    border-radius: 28px;
+    border: 1px solid var(--purple-24);
+    background: linear-gradient(180deg, var(--surface-dark-top), var(--surface-dark-bottom));
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+}
+
+.photo-lightbox-image {
+    width: 100%;
+    max-height: 70vh;
+    object-fit: contain;
+    background: rgba(0, 0, 0, 0.24);
+}
+
+.photo-lightbox-close {
+    position: absolute;
+    top: 16px;
+    padding-bottom: 3px;
+    right: 16px;
+    z-index: 2;
+}
+
+.photo-lightbox-arrow {
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    width: 46px;
+    height: 46px;
+    padding-bottom: 11px;
+    border: 1px solid var(--purple-16);
+    border-radius: 999px;
+    background: rgba(20, 22, 40, 0.72);
+    color: var(--text);
+    font-size: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    cursor: pointer;
+    transform: translateY(-50%);
+    transition:
+        transform 0.18s ease,
+        background 0.18s ease;
+}
+
+.photo-lightbox-arrow:hover {
+    background: rgba(139, 128, 255, 0.2);
+    transform: translateY(-50%) scale(1.04);
+}
+
+.photo-lightbox-arrow-left {
+    left: 18px;
+}
+
+.photo-lightbox-arrow-right {
+    right: 18px;
+}
+
+.photo-lightbox-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 18px 22px;
+}
+
+.photo-lightbox-info h3 {
+    margin: 0;
+}
+
+.photo-lightbox-info p {
+    margin: 6px 0 0;
+}
+
+.photo-lightbox-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.photo-caption-edit {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.photo-lightbox-actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.photos-danger-btn {
+    color: #ffb3b3;
+}
+
+@media (max-width: 760px) {
+    .photo-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .photo-uploader-filter {
+        align-items: stretch;
+        flex-direction: column;
+        white-space: nowrap;
+    }
+
+    .photo-uploader-filter .input {
+        min-width: 0;
+    }
+
+    .photo-grid {
+        grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    }
+
+    .photo-thumb {
+        height: 145px;
+    }
+
+    .photo-lightbox-info {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
